@@ -1,6 +1,6 @@
 # boldizsar-labs
 
-Portfolio projects and case studies by Gergely Boldizsár, software developer (C#/.NET, Delphi, Oracle PL/SQL). My work is mainly in document management, digitisation and electronic signatures.
+Portfolio projects and case studies by Gergely Boldizsár, software developer (C#/.NET, Delphi, Oracle PL/SQL). My current focus is document management, digitisation and electronic signatures, and I am steadily moving into other areas as well.
 
 The source code of these projects is private. Each project has a public case study that describes what it does, why it is built the way it is, and what was learned. Read access to the code is available on request.
 
