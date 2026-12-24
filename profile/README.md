@@ -8,7 +8,7 @@ Each project has a write-up that describes what it does, why it is built the way
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Electronic signature platform](https://github.com/boldizsar-labs/signing-case-study) | Self-hosted signing service on EU DSS (private source; seals requested by AI agents are in development), a [web application](https://github.com/boldizsar-labs/signing-web) for seals and personal qualified signatures, and a [local Windows signing program](https://github.com/boldizsar-labs/signing-bridge) | Java, Spring Boot, ASP.NET Core 9, .NET 9, PostgreSQL |
+| [Electronic signature platform](https://github.com/boldizsar-labs/signing-platform) | Self-hosted signing service on EU DSS (private source; seals requested by AI agents are in development), a [web application](https://github.com/boldizsar-labs/signing-web) for seals and personal qualified signatures, and a [local Windows signing program](https://github.com/boldizsar-labs/signing-bridge) | Java, Spring Boot, ASP.NET Core 9, .NET 9, PostgreSQL |
 
 ## Contact
 
